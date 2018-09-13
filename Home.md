@@ -20,7 +20,7 @@ By Author A and Author B
 
 # Code
 
-* link to code repo
+* https://github.com/IBM/ensure-loan-fairness-aif360
 
 # Demo
 
