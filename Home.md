@@ -1,10 +1,10 @@
 # Short Name
 
-Samya Bias Toolbox
+Ensure Loan Fairness
 
 # Short Description
 
-A toolbox for bias metrics, explanations, and remediation.
+A demonstration of the AI Fairness 360 toolbox for bias metrics, explanations, and remediation.
 
 # Offering Type
 
@@ -12,7 +12,7 @@ Cognitive
 
 # Introduction
 
-During the training of Machine Learning models data scientists have observed that the model can include some type of bias. Due to the black box nature of the training process, these biases are difficult to root out. The Samya Bias Toolbox offers a means to identify and quantify these biases, as well as a path for remediation.
+During the training of Machine Learning models data scientists have observed that the model can include some type of bias. Due to the black box nature of the training process, these biases are difficult to root out. The [AI Fairness 360 toolbox](https://github.com/IBM/AIF360) offers a means to identify and quantify these biases, as well as a path for remediation.
 
 # Author
 
@@ -31,21 +31,26 @@ By Author A and Author B
 * link to youtube video
 
 # Overview
+A machine learning model makes predictions of an outcome for a particular instance. (Given an instance of a loan application, predict if the applicant will repay the loan.) The model makes these predictions based on a training dataset, where many other instances (other loan applications) and actual outcomes (whether they repaid) are provided. Thus, a machine learning algorithm will attempt to find patterns, or generalizations, in the training dataset to use when a prediction for a new instance is needed. (For example, one pattern it might discover is "if a person has salary > USD 40K and has outstanding debt < USD 5, they will repay the loan".) In many domains this technique, called supervised machine learning, has worked very well.
 
-Two to three sentences about what the code pattern does and uses.
+However, sometimes the patterns that are found may not be desirable or may even be illegal. For example, a loan repay model may determine that age plays a significant role in the prediction of repayment because the training dataset happened to have better repayment for one age group than for another. This raises two problems: 1) the training dataset may not be representative of the true population of people of all age groups, and 2) even if it is representative, it is illegal to base any decision on a applicant's age, regardless of whether this is a good prediction based on historical data.
 
-When the reader has completed this code pattern, they will understand how to:
+[AI Fairness 360](https://github.com/IBM/AIF360) is designed to help address this problem with fairness metrics and bias mitigators. Fairness metrics can be used to check for bias in machine learning workflows. Bias mitigators can be used to overcome bias in the workflow to produce a more fair outcome.
 
-* goal 1
-* goal 2
+When the reader has completed this Code Pattern, they will understand how to:
+
+* Compute a fairness metric on original data using [AI Fairness 360](https://github.com/IBM/AIF360)
+* Mitigate bias by transforming the original dataset
+* Compute fairness metric on transformed training dataset
 
 # Flow
 
 ![](https://github.com/IBM/ensure-loan-fairness-aif360/blob/master/doc/source/images/architecture.png)
 
-1. User interacts with Jupyter Notebook.
-2. Data is loaded into the notebook and used to create a Machine Learning scoring model.
-3. The notebook uses Samya tookit to assess fairness of Machine Learning model.
+1. User interacts with Watson Studio to create a Jupyter notebook
+1. Notebook imports the AIF360 toolkit.
+1. Data is loaded into the notebook.
+1. User runs the notebook, which uses Samya tookit to assess fairness of Machine Learning model.
 
 # Included components
 
