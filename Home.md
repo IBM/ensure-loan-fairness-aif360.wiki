@@ -41,7 +41,7 @@ When the reader has completed this code pattern, they will understand how to:
 
 # Flow
 
-![](link to architecture.png)
+![](https://github.com/IBM/ensure-loan-fairness-aif360/blob/master/doc/source/images/architecture.png)
 
 1. User interacts with Jupyter Notebook.
 2. Data is loaded into the notebook and used to create a Machine Learning scoring model.
