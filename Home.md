@@ -70,11 +70,18 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 ## Blog Title
 
+AI Fairness 360: Raising AI Right!
+
 ## Blog Author
+
+This post is co-authored by Aleksandra Mojsilovic, IBM Research Fellow,  Angel Diaz, Vice President, Developer Technology and Advocacy. and Ruchir Puri, Chief Architect, IBM Watson
 
 ## Blog Content
 
+https://ibm.ent.box.com/notes/314203786418?s=paapkzcm5y2mq4owzf41sqd27yw7em0t
+
 # Links
 
-* [title](link): description
+* [AI Fairness Toolkit (AIF360)](https://github.com/IBM/AIF360)
+* [Contact AIF360 team on Slack](https://aif360.slack.com/)
 
