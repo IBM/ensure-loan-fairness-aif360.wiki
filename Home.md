@@ -16,7 +16,7 @@ During the training of Machine Learning models data scientists have observed tha
 
 # Author
 
-By Author A and Author B
+By Michael Hind and Karthikeyan Natesan Ramamurthy
 
 # Code
 
